@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "algorithm": "AES-256-GCM",
+  "nonce": "UiXdKDOsgVNyvpaG",
+  "ciphertext": "hrIQCWxxSU1EsCtTR12sbpheadPok4exbcNBoN7bnhQzDDdB2eurEtAAKzW1"
+}
